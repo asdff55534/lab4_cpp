@@ -45,7 +45,6 @@ int ReadInteger(const char* message) {
 }
 
 int main() {
-  std::cout << "Лабораторная работа 4. Вариант 9\n\n";
 
   Point a;
 
