@@ -15,7 +15,7 @@ Point::Point() : x_(0.0), y_(0.0) {}
 Point::Point(double x, double y) : x_(x), y_(y) {
     if (!IsValid(x_) || !IsValid(y_)) {
         throw std::invalid_argument(
-            "Coordinates must be finite numbers");
+            "Координаты должны быть конечными числами");
     }
 }
 
@@ -33,7 +33,7 @@ double Point::GetY() const {
 void Point::SetX(double value) {
     if (!IsValid(value)) {
         throw std::invalid_argument(
-            "X coordinate must be finite");
+            "Координата X должна быть конечным числом");
     }
 
     x_ = value;
@@ -42,7 +42,7 @@ void Point::SetX(double value) {
 void Point::SetY(double value) {
     if (!IsValid(value)) {
         throw std::invalid_argument(
-            "Y coordinate must be finite");
+            "Координата Y должна быть конечным числом");
     }
 
     y_ = value;
@@ -88,7 +88,7 @@ Point::operator int() const {
     if (value < std::numeric_limits<int>::min() ||
         value > std::numeric_limits<int>::max()) {
         throw std::out_of_range(
-            "X coordinate is outside the int range");
+            "Координата X находится за пределами диапазона типа int");
         }
 
     return static_cast<int>(x_);
